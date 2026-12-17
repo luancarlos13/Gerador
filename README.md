@@ -13,6 +13,7 @@ Aplicação web interativa que permite descrever um estilo ou ideia visual em li
 - HTML5 🟠
 - CSS3 🔵
 - JavaScript 🟡
+- API ⚡
 - Git 🟢
 - GitHub Pages ⚫
 
